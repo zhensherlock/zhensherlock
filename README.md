@@ -12,9 +12,14 @@ Follow along for new tools, integration examples, and project updates.
 
 [My GitHub Resume](https://resume.github.io/?zhensherlock) created by [GitHub Résumé](https://github.com/resume/resume.github.com)
 
-![Profile views](https://komarev.com/ghpvc/?username=zhensherlock&style=flat-square)
-
 ### GitHub Stats
+
+<p align="center">
+  <img alt="Profile Views" src="https://img.shields.io/badge/dynamic/xml?url=https%3A%2F%2Fkomarev.com%2Fghpvc%2F%3Fusername%3Dzhensherlock&amp;query=%28%2F%2F%2A%5Blocal-name%28%29%3D%27text%27%5D%29%5Blast%28%29%5D%2Ftext%28%29&amp;label=Profile+Views&amp;labelColor=3f3f46&amp;color=febc20&amp;style=flat-square" />
+  <a href="https://gitranks.com/profile/zhensherlock/ranks"><img alt="GitRanks Contributor Rank" src="https://gitranks.com/badge/user/zhensherlock/rank.svg?by=contributions&amp;scheme=custom&amp;left=%233f3f46&amp;right=%23febc20&amp;label=Contributor+Rank&amp;logo=0" /></a>
+  <a href="https://gitranks.com/profile/zhensherlock/ranks"><img alt="GitRanks Followers Rank" src="https://gitranks.com/badge/user/zhensherlock/rank.svg?by=followers&amp;scheme=custom&amp;left=%233f3f46&amp;right=%23febc20&amp;label=Followers+Rank&amp;logo=0" /></a>
+  <a href="https://gitranks.com/profile/zhensherlock/ranks"><img alt="GitRanks Stars Rank" src="https://gitranks.com/badge/user/zhensherlock/rank.svg?scheme=custom&amp;left=%233f3f46&amp;right=%23febc20&amp;label=Stars+Rank&amp;logo=0" /></a><img alt="" width="1" height="1" src="https://komarev.com/ghpvc/?username=zhensherlock&amp;style=pixel" />
+</p>
 
 <p align="center">
   <picture>
